@@ -11,7 +11,7 @@
     {
       "name": "warden",
       "source": "./",
-      "description": "Record, audit and enforce your repository's own engineering standards (rules), with an independent read-only checker for every slice, and prove every change in the running app through a project verify skill.",
+      "description": "Record, audit and enforce your repository's own engineering standards (rules), with an independent read-only checker for every slice.",
       "version": "0.9.0",
       "author": {
         "name": "Andrew Leach",
